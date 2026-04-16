@@ -1,0 +1,5 @@
+ADD_CHILD Margaret Bill Male
+ADD_CHILD Margaret Charlie Male
+ADD_CHILD Margaret Percy Male
+GET_RELATIONSHIP Bill Siblings
+GET_RELATIONSHIP Bill Maternal-Aunt
